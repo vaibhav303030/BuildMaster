@@ -1,0 +1,21 @@
+API end points for construction
+1)Project Management:-
+A=> “http://localhost:5100/api/project/getData”  => to send project form details to backend =>post =>expect form data from frontend  
+B=> “http://localhost:5100/api/project/sendData”  => to get  project  details from backend to render it on frontend =>get
+C=> “http://localhost:5100/api/project/updateData”  => to update project  details in database =>post =>expect id and details that admin want to update
+D=> “http://localhost:5100/api/project/deleteData”  =>to delete project  details from database =>expect id
+
+2)Contact:-
+A=> “http://localhost:5100/api/contact/getData”  => to send contact form details to backend  =>post =>expect form data from frontend
+B=> “http://localhost:5100/api/contact/sendData”  => to get  contact details from backend to render it on frontend =>get
+C=> “http://localhost:5100/api/contact/reply”  => to redirect admin to email =>post =>expect email and subject and it will redirect admin to email box with that email and subject
+
+3)Company details:-
+A=> “http://localhost:5100/api/company/getData”  => to send company form details to backend =>post =>expect form data from frontend  
+B=> “http://localhost:5100/api/company/sendData”  => to get company  details from backend to render it on frontend =>get
+C=> “http://localhost:5100/api/company/updateData”  => to update company  details in database =>post =>expect id and form details that admin want to update
+
+4)enquiry Management:-
+A=> “http://localhost:5100/api/enquiry/getData”  => to send enquiry form details to backend =>post =>expect form data from frontend  
+B=> “http://localhost:5100/api/enquiry/sendData”  => to get  enquiry  details from backend to render it on frontend =>get
+C=> “http://localhost:5100/api/enquiry/updateData”  => to update enquiry  details in database =>post =>expect id and details that admin want to update
